@@ -1,0 +1,21 @@
+{
+  "scheduleId": "example-week",
+  "title": "Imported nightly schedule",
+  "context": "Confirm the day-field rule documented by the scheduler owner.",
+  "from": "2028-02-27T00:00:00Z",
+  "to": "2028-03-03T00:00:00Z",
+  "rules": [
+    {
+      "id": "overnight",
+      "expression": "0 9 29 * 1"
+    },
+    {
+      "id": "month-end",
+      "expression": "30 23 29 2 *"
+    },
+    {
+      "id": "weekday",
+      "expression": "0 12 * * 1-5"
+    }
+  ]
+}
